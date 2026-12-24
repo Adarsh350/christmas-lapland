@@ -1,0 +1,140 @@
+[hidden]{display:none!important}
+#compass{position:fixed;top:76px;right:4%;border:1px solid #ffffff77;border-radius:20px;overflow:hidden;box-shadow:0 4px 18px #112a4055;background:#122c37;cursor:pointer}
+#radar{width:162px;display:block}
+#tally{display:block;padding:6px 0 10px;text-align:center;font-size:12px}
+#stage{position:fixed;inset:0;pointer-events:none}
+#where{position:absolute;top:22px;left:4%;padding:8px 15px;background:#291810ca;border-radius:16px;font:21px Georgia;max-width:58vw}
+#exit{position:absolute;top:20px;right:4%;pointer-events:auto}
+#talk{position:absolute;bottom:max(2%,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(590px,95vw);padding:15px 18px;background:#201c1af0;border:1px solid #ffda9488;border-radius:22px;box-shadow:0 6px 28px #0005;pointer-events:auto;text-align:center}
+#who{color:#ffce84;display:block}#words{line-height:1.38;margin:8px 0 12px}#reply{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+#reply button{background:#ffe2ab;color:#40291a;border:none;padding:11px 16px}
+#reply button:hover{background:white}
+.inside header,.inside footer,.inside #tools,.inside #compass,.yard #compass,.inside #treat,.yard #treat,body:has(#talk:not([hidden])) #pad{display:none!important}
+#treat{position:fixed;left:4%;top:108px}
+#act{white-space:normal}
+@media(max-width:850px),(max-height:560px){#compass{display:none}#talk{font-size:14px;padding:11px}#reply button{font-size:13px;padding:10px 12px}#where{font-size:16px}}
+@media(max-height:550px){#talk{width:37%;right:1%;left:auto;transform:none;max-height:76%;overflow:auto}#reply button{padding:8px}#act{bottom:20px}}
+@media(pointer:fine) and (min-width:900px){#act{bottom:72px}.inside #act{bottom:38px}}
+#reply button:focus-visible,#act:focus-visible{outline:3px solid white;outline-offset:3px}
+#treat{max-width:43vw;font-size:13px}
+#follow{position:fixed;left:50%;transform:translateX(-50%);bottom:229px;background:#214a50}
+#indoorPhoto{position:absolute;right:138px;top:20px;pointer-events:auto}
+#where{max-width:calc(100vw - 264px)}
+#collection{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+#collection button{padding:0;border:0;background:#173847;border-radius:10px;overflow:hidden;margin:0;font:15px Georgia}
+#collection img{width:100%;display:block}
+#collection span{display:block;padding:9px}
+#saveArt{display:inline-block;padding:12px 15px;color:white;background:#266255;border-radius:26px;font-weight:600;text-decoration:none;margin:8px}
+#collection:empty{display:none}
+@media(max-width:899px),(pointer:coarse){
+footer{gap:5px!important;bottom:max(13px,env(safe-area-inset-bottom))!important}
+footer button{padding:9px 12px!important}
+#status{bottom:150px!important}
+#act{bottom:190px!important}
+#follow{bottom:250px}
+#where{font-size:14px;max-width:43vw;padding:8px}
+#indoorPhoto{right:111px}
+#exit,#indoorPhoto{padding:10px;font-size:13px}
+}
+@media(pointer:fine) and (min-width:900px){#follow{bottom:130px}footer{right:2%!important;gap:4px!important}footer button{padding:10px!important}}
+@media(max-height:500px){#status{bottom:4px!important}#act{bottom:51px!important}#follow{bottom:116px}}
+#shot{user-select:auto;-webkit-touch-callout:default}#saveArt{touch-action:manipulation}
+#hands{display:block;width:fit-content;margin:9px auto 0;padding:3px 7px;border-radius:6px;color:#f8d9a8;background:linear-gradient(to right,#87512c var(--fill,0%),transparent var(--fill,0%));pointer-events:none}
+@media(max-height:690px){#hands{font-size:11px;margin-top:4px}#words{margin:4px 0 7px}}
+#hands{text-transform:none;letter-spacing:.02em;font-size:13px;font-weight:500}
+#indoorPhoto{right:calc(4% + 118px)}
+@media(max-width:899px),(pointer:coarse){#indoorPhoto{right:calc(4% + 99px)}#where{max-width:calc(92% - 188px)}}
+#book{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:9px 0 14px;border-top:1px solid #c2af89;background:linear-gradient(90deg,transparent 48%,#eedfc8,transparent 52%)}
+#book .seal{background:none;color:#755f47;display:flex;align-items:center;text-align:left;margin:0;padding:6px;gap:8px;font:16px Georgia;border:1px dashed #c2af89;border-radius:7px}
+#book .ink{color:#116354;border:1px solid #387c7080;background:#387c7008}
+#book .ink:nth-child(3n){color:#9d372e}
+#book .seal:hover{background:#dfbf7533}
+.seal svg{width:42px;flex:none;border:3px double currentColor;border-radius:50%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;padding:3px;transform:rotate(-11deg)}
+.seal small{display:block;margin-top:4px;font-size:9px;letter-spacing:1px}
+@media(max-width:410px){#book .seal{font-size:14px;padding:4px;gap:4px}.seal svg{width:32px}footer{gap:3px!important}#status{bottom:158px!important}}
+.trip header,.trip #tools,.trip footer,.trip #pad,.trip #act,.trip #status,.trip #treat,.trip #compass{display:none!important}
+#trip{position:fixed;inset:0;pointer-events:none;text-align:center;background:linear-gradient(#091b3444,transparent 26%,transparent 72%,#08192a96)}
+#controls{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));left:2%;width:96%;pointer-events:auto}
+#controls button{margin:3px}
+#caption{margin:6vh auto 0;width:fit-content;max-width:88%;text-shadow:0 1px 6px #102334;font:italic clamp(19px,3vw,30px) Georgia;color:#fff6dc}
+#cue{display:flex;align-items:center;justify-content:center;gap:10px}
+#again{padding:4px 9px;background:transparent;color:#ffefcf;font-size:12px}
+#reply.finished button:not(:first-child){background:#503d35;color:#fff7df}
+#reply button:disabled{opacity:.56;cursor:wait}
+#talk{max-height:42dvh;overflow-y:auto}
+#postbag{display:grid}
+#postbag button{border-radius:10px;text-align:left;background:#24514a}
+.stationery{font:20px Georgia;text-align:left;padding:0 12px 18px;line-height:1.6}
+.stationery i{color:#87312f;font-size:24px}
+@media(max-height:550px){#talk{max-height:75dvh}}
+body.departing > :not(#world,#journey,#radio,dialog,script){display:none!important}
+#journey{position:fixed;inset:0;z-index:30;display:flex;align-items:center;flex-direction:column;justify-content:space-between;text-align:center;background:linear-gradient(#05182ad4,transparent 32%,transparent 67%,#03111ad9)}
+#flightHead{padding:clamp(38px,9dvh,110px) 8px 0;text-shadow:0 2px 13px #0f1e38}
+#flightHead small{letter-spacing:.24em;color:#ffedbc}
+#flightTitle{margin:8px 0;font:normal clamp(26px,4.5vw,60px)/1.06 Georgia;color:ivory;letter-spacing:-.036em}
+.boarding #flightTitle{font-size:clamp(36px,min(8vw,9vh),98px);font-style:italic}
+#flightTools{position:absolute;top:max(12px,env(safe-area-inset-top));right:14px}
+#flightTools button,#bypass{background:#0c1a2e91;padding:10px 13px;font-size:13px}
+#flightFoot{margin-bottom:max(3.3dvh,env(safe-area-inset-bottom));width:min(340px,89%);display:grid;justify-items:center;gap:9px}
+#ticket{width:100%;background:#fff6df;color:#193245;padding:16px 23px;border-radius:15px;box-shadow:0 6px 30px #070f2059}
+#ticket small{color:#99252a}
+#routeNames{display:flex;align-items:center;gap:15px;justify-content:space-between;font:30px Georgia;padding:10px 0 12px;border-bottom:1px dashed #af9573;margin-bottom:12px}
+#routeNames span{display:block;font:13px system-ui}
+#routeNames i{flex:1;font:23px Georgia;color:#912f2f}
+#board,#advance{background:#982339;color:white;width:100%;border-color:#fff5c88c}
+#advance{background:#fff2d6;color:#18273b;width:auto;padding:12px 28px}
+#progress{position:absolute;bottom:0;height:3px;background:#ffdc94;left:0}
+#track{width:80%;position:relative;border-top:1px dashed ivory;margin:25px}
+#planeDot{position:absolute;transform:translate(-50%,-54%);font:30px Georgia;color:#ffe095;text-shadow:0 1px 4px #131634}
+@media(max-height:720px){#ticket{padding:10px 15px}#routeNames{font-size:21px;padding:4px 0;border:0;margin-bottom:4px}#flightHead{padding-top:30px}}
+@media(max-width:780px){#flightHead{padding-top:74px}}
+@media(max-height:510px){#flightHead{padding-top:14px;max-width:60%}#flightHead small,#ticket small,#routeNames span{display:none}#flightTitle,.boarding #flightTitle{font-size:26px}#flightFoot{width:96%;display:flex;justify-content:center}#ticket{display:flex;gap:12px;align-items:center;width:auto;padding:5px 7px 5px 14px}#routeNames{font-size:15px;margin:0}#track{width:30%}}
+#radio{position:fixed;z-index:55;top:max(68px,calc(50px + env(safe-area-inset-top)));right:12px;width:min(352px,calc(100vw - 24px));max-height:calc(100dvh - 82px);overflow:auto;background:#0a222fee;box-shadow:0 8px 26px #09192952;color:#fff7e6;border:1px solid #fff3;border-radius:17px;padding:7px;backdrop-filter:blur(12px)}
+#radio a{color:#ffebba;text-underline-offset:3px}
+.musicBar{display:flex;gap:5px;align-items:center;padding:0 0 5px 7px;font:600 13px system-ui}
+.musicBar a{margin-right:auto}
+.musicBar button{font:500 12px system-ui;padding:7px 10px}
+#musicSlot{min-height:80px;text-align:center;font:14px system-ui}
+#musicSlot iframe{display:block;width:100%;height:80px;border:0;border-radius:12px}
+#musicPrivacy{font:12px/1.4 system-ui}
+#musicPrivacy summary{position:absolute;top:15px;left:143px;cursor:pointer;list-style:none;color:#e3e3e3}
+#musicPrivacy p{margin:8px}
+#radio{width:min(334px,calc(100vw - 18px));right:9px}
+.musicBar{gap:3px;font-size:12px}
+.musicBar button{padding:6px 9px}
+@media(min-width:900px){body:not(.departing,.inside,.trip):has(#radio:not([hidden])) #compass{top:211px}}
+@media(max-width:1080px) and (min-height:620px){body.departing:has(#radio:not([hidden])) #flightHead{padding-top:212px}}
+@media(max-width:760px) and (min-height:620px){#radio{left:50%;transform:translateX(-50%);top:58px}body.departing:has(#radio:not([hidden])) #flightTitle{font-size:clamp(23px,4vh,36px)}}
+@media(max-width:339px){#musicPrivacy summary{left:126px}.musicBar button{padding:6px}.musicBar{font-size:11px}}
+@media(max-height:619px){#radio{top:57px;right:6px}body.departing:has(#radio:not([hidden])) #flightHead{align-self:start;width:53%;padding-top:10px}}
+@media(max-width:760px) and (min-height:620px){body:not(.departing):has(#radio:not([hidden])) #radio{top:80px}body:has(#radio:not([hidden])) #treat{top:222px}}
+@media(min-width:1081px) and (max-width:1350px){body.departing:has(#radio:not([hidden])) #flightTitle{font-size:4.1vw}}
+#sceneMusic{display:none}
+body:is(.inside,.trip) #sceneMusic:not([hidden]){display:block;position:fixed;z-index:32;top:74px;right:4%;padding:10px 14px}
+#musicHelp{display:block;text-align:center;padding:4px 0 1px;font:12px system-ui;color:#fff1ce}
+@media(min-width:900px){body:not(.departing,.inside,.trip):has(#musicHelp:not([hidden])) #compass{top:234px}}
+#flightPlace{display:block;max-width:95vw;line-height:1.55}
+@media(min-width:900px) and (max-width:1200px) and (min-height:620px){
+body.departing:has(#radio:not([hidden])) #flightHead{align-self:start;padding-top:5vh;width:calc(100vw - 342px)}
+body.departing .boarding #flightTitle{font-size:clamp(32px,5vw,62px)}}
+@media(max-width:899px) and (min-height:620px){
+body.departing:has(#radio:not([hidden])) #flightHead{padding-top:226px}
+body.departing:has(#radio:not([hidden])) #flightPlace{font-size:9px}
+body.departing:has(#radio:not([hidden])) #flightTitle{font-size:clamp(22px,4.1vh,38px);margin-top:3px}}
+@media(max-height:740px) and (min-height:620px) and (max-width:899px){
+body.departing:has(#radio:not([hidden])) #flightHead{padding-top:219px}
+body.departing:has(#radio:not([hidden])) #flightPlace{display:none}
+body.departing:has(#radio:not([hidden])) #flightTitle{font-size:24px}}
+@media(min-width:1081px) and (min-aspect-ratio: 8/5){
+ #journey.boarding #flightHead{padding-top:3.4dvh}
+ #journey.boarding #flightTitle{font-size:min(4.8vw,7.2dvh)}
+}
+@media(min-width:900px) and (max-height:800px) and (min-height:511px){
+ #journey.boarding #ticket{padding:9px 15px}
+ #journey.boarding #routeNames{font-size:22px;padding:5px 0;margin-bottom:6px}
+ #journey.boarding #flightFoot{margin-bottom:12px;gap:6px}
+}
+@media(max-height:619px) and (min-width:900px){
+ body.departing:has(#radio:not([hidden])) #journey.boarding #flightHead{padding:12px 0 0 3vw;text-align:left}
+ #journey.boarding #flightTitle{font-size:34px}
+}
