@@ -2,9 +2,9 @@
 
 **[Play Christmas Lapland](https://christmas-lapland.vercel.app/) · [Explore the ten stops](#the-ten-stops) · [Run locally](#run-locally)**
 
-Christmas Lapland is a 3D Christmas card you can walk through. Board an Airbus A380 in Mumbai, fly north to Rovaniemi, then explore a snowy village at your own pace. Every stop has a letter to read and something to do. Collect all ten passport stamps to unlock the Christmas finale.
+Christmas Lapland is a 3D Christmas card you can walk through. Board an Airbus A380 in San Francisco, fly north to Rovaniemi, then explore a snowy village at your own pace. Every stop has a letter to read and something to do. Collect all ten passport stamps to unlock the Christmas finale.
 
-![A double-decker plane on the apron at Mumbai Airport at sunset](./mumbai.webp)
+![A double-decker plane on the apron at San Francisco International Airport at sunset](./sfo.webp)
 
 ## Your first visit
 
@@ -69,7 +69,7 @@ Use a current browser with WebGL 2 and hardware acceleration for the full 3D sce
 | [index.html](./index.html) | Page structure, flight controls, card dialog, fallback greeting and Spotify integration |
 | [inside.css](./inside.css) | Village, flight, indoor scenes, mobile layouts and controls |
 | [world.js](./world.js) | Bundled renderer, characters, navigation, activities, letters, local saves and image exports |
-| `mumbai.webp`, `mumbai-mobile.webp`, `terminal.webp`, `clouds.webp`, `journey.webp` | Flight and airport artwork |
+| `sfo.webp`, `sfo-mobile.webp`, `sfo-terminal.webp`, `clouds.webp`, `journey.webp` | Flight and airport artwork |
 | `north.webp`, `sky.webp`, `spruce.webp`, `windows.webp` | Village scenery and textures |
 | `down.webp`, `parka.webp` | Winter clothing textures |
 | [THREE-LICENSE.txt](./THREE-LICENSE.txt) | Third-party license notice for Three.js |
