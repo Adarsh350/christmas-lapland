@@ -94,7 +94,7 @@ The optional music player uses Spotify’s hosted embed. Loading it contacts Spo
 
 ## Deployment and release checks
 
-Publish the repository root to a static host. Keep `index.html`, the CSS, JavaScript and WebP files together with the same filenames and capitalization. For a manual Vercel deployment, use the static project preset, leave the build command empty and serve the root directory. A push to GitHub only updates the hosted game if a deployment integration has been configured.
+Publish the repository root to a static host. Keep `index.html`, the CSS, JavaScript and WebP files together with the same filenames and capitalization. For a manual Vercel deployment, use the static project preset, leave the build command empty and serve the root directory. Vercel automatically deploys pushes to `main` to [christmas-lapland.vercel.app](https://christmas-lapland.vercel.app/). Check the production deployment in Vercel against the commit SHA before sharing an update.
 
 Before sharing an update, check the following on a phone-sized screen and a desktop browser.
 
